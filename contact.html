@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+body{
+    background:url("https://images.unsplash.com/photo-1505751172876-fa1923c5c528");
+    background-size:cover;
+    background-position:center;
+    min-height:100vh;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    text-align:center;
+}
+
+.overlay h1{
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.contact-box{
+    background:#fff;
+    color:#333;
+    padding:30px;
+    width:400px;
+    border-radius:8px;
+    text-align:left;
+}
+
+.contact-box h2{
+    text-align:center;
+    color:#e63946;
+    margin-bottom:10px;
+}
+
+.line{
+    width:60px;
+    height:3px;
+    background:#e63946;
+    margin:10px auto 20px;
+}
+
+label{
+    font-size:14px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+textarea{
+    resize:none;
+    height:100px;
+}
+
+.btn{
+    width:100%;
+    padding:12px;
+    background:#e63946;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#c0392b;
+}
+
+.info{
+    margin-top:15px;
+    font-size:14px;
+    text-align:center;
+}
+
+.back-btn{
+    margin-top:15px;
+    padding:8px 15px;
+    background:#e63946;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+@media(max-width:500px){
+    .contact-box{
+        width:90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <h1>Contact Us</h1>
+
+    <div class="contact-box">
+
+        <h2>Get in Touch</h2>
+        <div class="line"></div>
+
+        <form action="contact.php" method="post">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" name="name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" name="email" required>
+
+            <label>Message</label>
+            <textarea placeholder="Write your message..." required name="message" ></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+
+        <div class="info">
+            Email: support@blood.com<br>
+            Phone: +91 9876543210
+        </div>
+
+        <button class="back-btn" onclick="window.location.href='index.html'">Back to Home</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>

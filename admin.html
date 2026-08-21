@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+body{
+    background:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTylJGbLUatnjM0Y44G4Vqx3-HGULWWBKPdZA&s");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.6);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    color:white;
+}
+
+.overlay h1{
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.login-box{
+    background:#fff;
+    padding:30px;
+    width:350px;
+    border-radius:5px;
+    text-align:left;
+}
+
+.login-box label{
+    font-size:13px;
+    color:#333;
+}
+
+.login-box input{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+.login-btn{
+    width:100%;
+    padding:10px;
+    background:#e63946;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.link{
+    font-size:13px;
+    color:#3b5d7a;
+    margin-top:10px;
+    display:block;
+}
+
+.back-btn{
+    margin-top:20px;
+    padding:8px 15px;
+    background:#e63946;
+    color:white;
+    border:none;
+    cursor:pointer;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+@media(max-width:500px){
+    .login-box{
+        width:90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <h1>Blood Donation System</h1>
+
+    <div class="login-box">
+
+        <form>
+
+            <label>YOUR USERNAME</label>
+            <input type="text" name="username" placeholder="Username" required>
+
+            <label>PASSWORD</label>
+            <input type="password" name="password" placeholder="Password" required>
+
+            <button type="submit" class="login-btn">LOGIN</button>
+
+            <a href="#" class="link">Forgot Password</a>
+
+        </form>
+
+        <button class="back-btn" onclick="window.location.href='index.html'">Back to Home</button>
+
+    </div>
+
+</div>
+
+</body>
+</html>

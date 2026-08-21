@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Login</title>
+<style>
+body{
+    background:#f1f1f1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.box{
+    background:white;
+    padding:30px;
+    width:320px;
+    border-radius:8px;
+}
+input,button{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+button{
+    background:#e63946;
+    color:white;
+    border:none;
+}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h2>Admin Login</h2>
+
+<form action="admin_login.php" method="post">
+<input type="email" name="email" placeholder="Admin Email" required>
+<input type="password" name="password" placeholder="Password" required>
+<button type="submit">Login</button>
+</form>
+
+</div>
+</body>
+</html>

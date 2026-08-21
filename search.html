@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search Donors</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#f5f5f5;
+}
+
+.logo{
+    color:#e63946;
+}
+
+.menu a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#e63946;
+}
+
+.search-section{
+    background:#f25c3c;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.search-section h1{
+    margin-bottom:10px;
+}
+
+.line{
+    width:100px;
+    height:3px;
+    background:white;
+    margin:10px auto 30px;
+}
+.form{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.form select{
+    padding:10px;
+    width:200px;
+    border:none;
+    border-radius:5px;
+}
+
+.btn{
+    padding:10px 25px;
+    background:white;
+    color:#f25c3c;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px 20px;
+    background:#f5f5f5;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#e63946;
+}
+
+.badge{
+    background:#007bff;
+    color:white;
+    padding:3px 8px;
+    border-radius:4px;
+    font-size:12px;
+}
+
+.status{
+    color:#e63946;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+@media(max-width:600px){
+    .form{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .form select{
+        width:80%;
+    }
+
+    .btn{
+        width:60%;
+    }
+
+    .nav{
+        flex-direction:column;
+    }
+
+    .menu a{
+        display:block;
+        margin:8px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="nav">
+    <h2 class="logo">DONATETHEBLOOD</h2>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Donors</a>
+        <a href="search.html">Search</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="admin.html">Admin</a>
+        <a href="login.html">Login</a>
+    </div>
+</div>
+
+<div class="search-section">
+    <h1>Search Donors</h1>
+    <div class="line"></div>
+
+    <form class="form" action="search.php" method="post" >
+        <select name="city" >
+            <option>-- Select --</option>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>Kolkata</option>
+            <option>Punjab</option>
+            <option>Bihar</option>
+            <option>Bengaluru</option>
+            <option>Pune</option>
+            <option>Hydrabad</option>
+        </select>
+
+        <select name="blood" >
+            <option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>O+</option>
+<option>O-</option>
+<option>AB+</option>
+<option>AB-</option>
+        </select>
+
+        <button class="btn">Search</button>
+    </form>
+</div>
+
+</div>
+
+</body>
+</html>
